@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "vvv-verasvirtualvault"
+  },
+  "targets": {
+    "vvv-verasvirtualvault": {
+      "hosting": {
+        "vault": [
+          "vvv-verasvirtualvault",
+          "vvv-verasvirtualvault10011"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

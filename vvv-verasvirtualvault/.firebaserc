@@ -1,0 +1,22 @@
+{
+  "projects": {
+    "vvv-verasvirtualvault": "project-37e88549-a700-46e8-9af"
+  },
+  "targets": {
+    "vvv-verasvirtualvault": {
+      "hosting": {
+        "vault": [
+          "vvv-verasvirtualvault10011"
+        ]
+      }
+    },
+    "project-37e88549-a700-46e8-9af": {
+      "hosting": {
+        "vault": [
+          "vvv-verasvirtualvault10011-2df32"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
